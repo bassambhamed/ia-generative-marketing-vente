@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tableau de bord</title>
+<style>
+:root{color-scheme:light;--fond:#F6F7F1;--carte:#fff;--encre:#23291C;--second:#5C6551;--filet:#DDE2D2;--marque:#47751B;--pale:#EDF1E3;--alerte:#9A4522}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--encre);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1180px;margin:0 auto;padding:28px 20px 48px}
+header p{margin:4px 0;color:var(--second)}
+h1{font-size:1.75rem;line-height:1.2;margin:0}
+h2{font-size:1.02rem;margin:0 0 12px}
+.filtres{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:20px 0}
+.filtres label{font-size:.82rem;color:var(--second);display:grid;gap:4px}
+select,button{font:inherit;padding:8px 12px;border:1px solid var(--filet);border-radius:8px;background:var(--carte);color:var(--encre)}
+button{cursor:pointer}
+select:focus-visible,button:focus-visible,.zone:focus-visible{outline:3px solid var(--marque);outline-offset:2px}
+.etat{margin-left:auto;color:var(--second);font-size:.88rem}
+.grille{display:grid;gap:14px}
+#indicateurs{grid-template-columns:repeat(auto-fit,minmax(195px,1fr))}
+#graphiques{grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));margin:14px 0}
+.carte{background:var(--carte);border:1px solid var(--filet);border-radius:12px;padding:16px 18px;min-width:0}
+.nom{font-size:.88rem;font-weight:600;color:var(--second)}
+.valeur{font-size:1.85rem;font-weight:700;line-height:1.25}
+.unite{font-size:.95rem;font-weight:500;color:var(--second)}
+.def{font-size:.8rem;color:var(--second);margin:4px 0 0}
+.barre{display:grid;grid-template-columns:minmax(90px,36%) 1fr;gap:10px;align-items:center;padding:4px 0;font-size:.88rem}
+.barre .piste{display:flex;align-items:center;gap:8px;min-width:0}
+.barre i{display:block;height:16px;background:var(--marque);border-radius:0 4px 4px 0;min-width:2px;flex:none}
+.barre b{font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.barre:hover{background:var(--pale)}
+svg{width:100%;height:auto;display:block}
+.zone{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.88rem}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--filet);vertical-align:top}
+th{background:var(--pale);white-space:nowrap}
+.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+#alertes{list-style:none;padding:0;margin:14px 0}
+#alertes li{background:var(--carte);border:1px solid var(--filet);border-left:4px solid var(--alerte);border-radius:8px;padding:10px 14px;margin:8px 0}
+footer{margin-top:20px;color:var(--second);font-size:.86rem}
+@media print{.filtres{display:none}body{background:#fff}.carte{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<header><h1 id="titre"></h1><p id="contexte"></p></header>
+<div class="filtres" id="filtres"></div>
+<section class="grille" id="indicateurs" aria-label="Indicateurs"></section>
+<ul id="alertes" aria-label="Points d'attention"></ul>
+<section class="grille" id="graphiques" aria-label="Graphiques"></section>
+<section class="carte"><h2 id="titre-tableau"></h2><div class="zone" tabindex="0" role="region" aria-labelledby="titre-tableau"><table id="tableau"></table></div></section>
+<footer id="pied"></footer>
+</main>
+<script type="application/json" id="config">{}</script>
+<script type="application/json" id="donnees">[]</script>
+<script>
+"use strict";
+const C = JSON.parse(document.getElementById("config").textContent);
+const D = JSON.parse(document.getElementById("donnees").textContent);
+const $ = id => document.getElementById(id);
+const el = (t, txt, cl) => { const e = document.createElement(t); if (txt !== undefined) e.textContent = txt; if (cl) e.className = cl; return e; };
+const lib = c => (C.libelles || {})[c] || c;
+const nb = (x, d = 0) => x === null ? "—" : x.toLocaleString("fr-FR", {minimumFractionDigits: d, maximumFractionDigits: d});
+const passe = (l, ou) => Object.entries(ou || {}).every(([c, v]) => [].concat(v).includes(l[c]));
+const somme = (ls, c) => c === "lignes" ? ls.length : ls.reduce((s, l) => s + (parseFloat(l[c]) || 0), 0);
+// Tous les ratios sont calculés sur les totaux, jamais par moyenne de ratios.
+function calcule(k, lignes) {
+  const ls = lignes.filter(l => passe(l, k.ou));
+  if (k.calcul === "compte") return k.champ ? new Set(ls.map(l => l[k.champ])).size : ls.length;
+  if (k.calcul === "ratio") { const d = somme(ls, k.denominateur); return d ? somme(ls, k.numerateur) / d * (k.facteur || 1) : null; }
+  return somme(ls, k.champ);
+}
+const ind = nom => C.indicateurs.find(k => k.nom === nom);
+const affiche = (k, v) => nb(v, k.decimales || 0) + (v !== null && k.unite ? " " + k.unite : "");
+const choix = {};
+const groupes = (ls, c) => { const m = new Map(); ls.forEach(l => { if (!m.has(l[c])) m.set(l[c], []); m.get(l[c]).push(l); }); return m; };
+
+function filtres() {
+  (C.filtres || []).forEach(c => {
+    const l = el("label", lib(c)), s = el("select"); s.dataset.champ = c;
+    s.append(new Option("Tous", ""));
+    [...new Set(D.map(x => x[c]))].filter(Boolean).sort((a, b) => a.localeCompare(b, "fr")).forEach(v => s.append(new Option(v, v)));
+    s.onchange = () => { choix[c] = s.value; rendu(); };
+    l.append(s); $("filtres").append(l);
+  });
+  if ((C.filtres || []).length) { const b = el("button", "Tout afficher"); b.onclick = () => { document.querySelectorAll("select").forEach(s => { s.value = ""; choix[s.dataset.champ] = ""; }); rendu(); }; $("filtres").append(b); }
+  const e = el("span", "", "etat"); e.id = "etat"; e.setAttribute("aria-live", "polite"); $("filtres").append(e);
+}
+function barres(g, ls, carte) {
+  const k = ind(g.indicateur);
+  let v = [...groupes(ls.filter(l => passe(l, g.ou)), g.par)].map(([n, x]) => [n, calcule(k, x)]).filter(x => x[1] !== null);
+  if (g.ordre) v.sort((a, b) => g.ordre.indexOf(a[0]) - g.ordre.indexOf(b[0])); else v.sort((a, b) => b[1] - a[1]);
+  if (g.max) v = v.slice(0, g.max);
+  const m = Math.max(...v.map(x => x[1]), 0);
+  v.forEach(([n, x]) => { const r = el("div", undefined, "barre"); r.title = n + " : " + affiche(k, x); r.append(el("span", n)); const p = el("div", undefined, "piste"), i = el("i"); i.style.width = (m ? x / m * 58 : 0) + "%"; p.append(i, el("b", affiche(k, x))); r.append(p); carte.append(r); });
+  if (!v.length) carte.append(el("p", "Aucune donnée pour cette sélection.", "def"));
+}
+function courbe(g, ls, carte) {
+  const k = ind(g.indicateur), N = "http://www.w3.org/2000/svg";
+  const v = [...groupes(ls.filter(l => passe(l, g.ou)), g.par)].map(([n, x]) => [n, calcule(k, x)]).filter(x => x[1] !== null).sort((a, b) => a[0] < b[0] ? -1 : 1);
+  if (!v.length) { carte.append(el("p", "Aucune donnée pour cette sélection.", "def")); return; }
+  const s = document.createElementNS(N, "svg"); s.setAttribute("viewBox", "0 0 480 210"); s.setAttribute("role", "img"); s.setAttribute("aria-label", g.titre + " : " + v.map(x => x[0] + ", " + affiche(k, x[1])).join(" ; "));
+  const m = Math.max(...v.map(x => x[1])) || 1, X = i => v.length < 2 ? 240 : 60 + i * 360 / (v.length - 1), Y = x => 165 - x / m * 120;
+  const a = (t, o, txt) => { const e = document.createElementNS(N, t); Object.entries(o).forEach(([c, w]) => e.setAttribute(c, w)); if (txt) e.textContent = txt; s.append(e); return e; };
+  a("line", {x1: 30, x2: 450, y1: 165, y2: 165, stroke: "#DDE2D2"});
+  a("polyline", {points: v.map((x, i) => X(i) + "," + Y(x[1])).join(" "), fill: "none", stroke: "#47751B", "stroke-width": 2});
+  v.forEach((x, i) => { const c = a("circle", {cx: X(i), cy: Y(x[1]), r: 5, fill: "#47751B", stroke: "#fff", "stroke-width": 2}); const t = document.createElementNS(N, "title"); t.textContent = x[0] + " : " + affiche(k, x[1]); c.append(t);
+    a("text", {x: X(i), y: Y(x[1]) - 13, "text-anchor": "middle", "font-size": 14, "font-weight": 600, fill: "#23291C"}, affiche(k, x[1])); a("text", {x: X(i), y: 188, "text-anchor": "middle", "font-size": 13, fill: "#5C6551"}, x[0]); });
+  carte.append(s, el("p", "L'axe vertical part de zéro.", "def"));
+}
+function tableau(ls) {
+  const T = C.tableau, t = $("tableau"); t.replaceChildren(); $("titre-tableau").textContent = T.titre;
+  const h = el("tr"), corps = [], cols = T.par ? [T.par, ...(T.details || [])] : T.colonnes, ks = T.par ? T.indicateurs.map(ind) : [];
+  cols.forEach(c => { const e = el("th", lib(c)); if ((T.nombres || []).includes(c)) e.className = "n"; e.scope = "col"; h.append(e); }); ks.forEach(k => { const e = el("th", k.nom, "n"); e.scope = "col"; h.append(e); });
+  const base = ls.filter(l => passe(l, T.ou));
+  if (T.par) for (const [, x] of groupes(base, T.par)) corps.push({c: cols.map(c => [...new Set(x.map(l => l[c]))].join(", ")), k: ks.map(k => calcule(k, x))});
+  else base.forEach(l => corps.push({c: cols.map(c => l[c]), k: []}));
+  const it = T.par ? T.indicateurs.indexOf(T.tri) : cols.indexOf(T.tri), sens = T.croissant ? 1 : -1;
+  if (it >= 0) corps.sort((a, b) => { if (T.par) return sens * ((a.k[it] ?? -1) - (b.k[it] ?? -1)); const u = a.c[it], w = b.c[it], n = (T.nombres || []).includes(T.tri); return sens * (n ? u - w : String(u).localeCompare(String(w), "fr")); });
+  const th = el("thead"), tb = el("tbody"); th.append(h);
+  corps.forEach(l => { const r = el("tr"); l.c.forEach((x, i) => { const n = (T.nombres || []).includes(cols[i]); r.append(el("td", n ? nb(parseFloat(x) || 0) : (x || "—"), n ? "n" : "")); }); l.k.forEach((x, i) => r.append(el("td", nb(x, ks[i].decimales || 0), "n"))); tb.append(r); });
+  t.append(th, tb);
+}
+function rendu() {
+  const ls = D.filter(l => Object.entries(choix).every(([c, v]) => !v || l[c] === v));
+  $("etat").textContent = ls.length === D.length ? `${D.length} lignes, sans filtre` : `${ls.length} lignes sur ${D.length}`;
+  $("indicateurs").replaceChildren(...C.indicateurs.filter(k => !k.masque).map(k => { const c = el("div", undefined, "carte"), v = el("div", nb(calcule(k, ls), k.decimales || 0), "valeur"); if (k.unite) v.append(" ", el("span", k.unite, "unite")); c.dataset.nom = k.nom; c.append(el("div", k.nom, "nom"), v, el("p", k.definition, "def")); return c; }));
+  $("graphiques").replaceChildren(...(C.graphiques || []).map(g => { const c = el("div", undefined, "carte"); c.append(el("h2", g.titre)); (g.type === "courbe" ? courbe : barres)(g, ls, c); return c; }));
+  tableau(ls);
+}
+document.title = $("titre").textContent = C.titre;
+$("contexte").textContent = `Pour : ${C.lecteur}. Décision à prendre : ${C.decision}`;
+(C.alertes || []).forEach(x => $("alertes").append(el("li", "⚠ " + x)));
+$("pied").append(el("p", `Source : ${C.source}. Données arrêtées au ${C.date_donnees}. Les filtres recalculent les indicateurs, pas les points d'attention.`), el("p", "Ce que cette page ne montre pas : " + C.limites));
+filtres(); rendu();
+</script>
+</body>
+</html>

@@ -1,0 +1,201 @@
+id_avis,date,produit,canal,note,commentaire
+AV001,2026-01-07,Huile visage et corps,revendeur,4,Fini les tiraillements après la douche. Je rachèterai.
+AV002,2026-01-09,Crème de jour Zeitoun,site web,5,"Je peux me maquiller juste après, ça ne peluche pas."
+AV003,2026-01-10,Crème de nuit Zeitoun,revendeur,4,"Hydrate bien, même quand il fait froid. Je recommande."
+AV004,2026-01-16,Savon à l'huile d'olive,revendeur,5,"Parfum léger, parfait le soir. À conseiller."
+AV005,2026-01-19,Savon à l'huile d'olive,Instagram,4,"Très bon produit, ma peau a bien meilleure mine. Je rachèterai."
+AV006,2026-01-19,Crème de nuit Zeitoun,site web,3,"Un peu cher, mais la qualité est là. Avis mitigé."
+AV007,2026-01-19,Savon à l'huile d'olive,site web,4,Convient à ma peau réactive. À conseiller.
+AV008,2026-01-20,Savon à l'huile d'olive,site web,4,Convient à ma peau réactive. Je rachèterai.
+AV009,2026-01-22,Crème de nuit Zeitoun,Instagram,5,"Fondant, agréable à étaler, une petite quantité suffit. Je recommande."
+AV010,2026-01-23,Crème de nuit Zeitoun,site web,2,"Aucun suivi, j'ai dû appeler trois fois. Dommage, le produit est bon."
+AV011,2026-01-24,Crème de nuit Zeitoun,Instagram,5,"Ma mère et moi l'utilisons, nous avons la peau toute douce."
+AV012,2026-01-26,Crème de jour Zeitoun,revendeur,2,Le flacon a fui dans mon sac. À améliorer.
+AV013,2026-01-27,Huile visage et corps,Instagram,5,"Fondant, agréable à étaler, une petite quantité suffit. Mes collègues l'ont adopté aussi."
+AV014,2026-01-27,Savon à l'huile d'olive,Instagram,1,"Le livreur n'est jamais passé, colis renvoyé."
+AV015,2026-02-01,Baume à lèvres,Instagram,1,Colis arrivé abîmé. Je ne rachèterai pas en l'état.
+AV016,2026-02-03,Crème de jour Zeitoun,site web,4,Mes joues ne pèlent plus. Merci !
+AV017,2026-02-07,Savon à l'huile d'olive,Instagram,2,Je n'aime pas du tout le parfum. Je ne rachèterai pas en l'état.
+AV018,2026-02-08,Crème de jour Zeitoun,site web,3,"Un peu cher, mais la qualité est là."
+AV019,2026-02-11,Crème de nuit Zeitoun,Instagram,2,Pas assez hydratant pour ma peau très sèche. À améliorer.
+AV020,2026-02-14,Crème de nuit Zeitoun,revendeur,2,Obligée de dévisser le flacon pour récupérer le produit. J'attendais mieux de cette marque.
+AV021,2026-02-20,Crème de jour Zeitoun,revendeur,2,"Rougeurs après deux applications, j'ai arrêté."
+AV022,2026-02-22,Eau micellaire,site web,5,L'odeur me rappelle le jardin de ma grand-mère. Mes collègues l'ont adopté aussi.
+AV023,2026-02-24,Crème de nuit Zeitoun,Instagram,5,Texture parfaite pour ma peau mixte.
+AV024,2026-02-24,Masque à l'argile,revendeur,1,Me pique les yeux. Je ne rachèterai pas en l'état.
+AV025,2026-02-25,Crème de jour Zeitoun,site web,5,Mes joues ne pèlent plus.
+AV026,2026-02-26,Crème de jour Zeitoun,site web,1,Le prix a encore augmenté. À améliorer.
+AV027,2026-02-28,Crème de nuit Zeitoun,revendeur,1,Ma peau tiraille encore en fin de journée.
+AV028,2026-03-01,Crème de nuit Zeitoun,revendeur,2,"La pompe envoie trop de produit d'un coup, quel gâchis. Je ne rachèterai pas en l'état."
+AV029,2026-03-02,Baume à lèvres,site web,4,Une marque tunisienne dont on connaît l'origine des ingrédients. À conseiller.
+AV030,2026-03-03,Crème de nuit Zeitoun,site web,4,Je sens la différence depuis que je l'utilise tous les jours. Mes collègues l'ont adopté aussi.
+AV031,2026-03-05,Crème de nuit Zeitoun,revendeur,5,"Ni collant ni lourd, même en été. Déjà mon troisième achat."
+AV032,2026-03-07,Huile visage et corps,Instagram,5,Ma peau est vraiment plus douce. Je recommande.
+AV033,2026-03-07,Savon à l'huile d'olive,Instagram,4,Une odeur de géranium très agréable. Je recommande.
+AV034,2026-03-10,Huile visage et corps,revendeur,5,Mes joues ne pèlent plus. Je recommande.
+AV035,2026-03-14,Crème de nuit Zeitoun,site web,3,Pas de grande différence avec ma crème habituelle.
+AV036,2026-03-18,Savon à l'huile d'olive,Instagram,5,"Très bon produit, ma peau a bien meilleure mine. Mes collègues l'ont adopté aussi."
+AV037,2026-03-19,Crème de nuit Zeitoun,Instagram,5,"Le parfum est discret, j'adore. Merci !"
+AV038,2026-03-21,Crème de nuit Zeitoun,Instagram,3,Prix dans la moyenne des marques naturelles.
+AV039,2026-03-26,Eau micellaire,site web,5,Peau très sensible et aucune réaction.
+AV040,2026-03-27,Savon à l'huile d'olive,site web,5,Peau confortable toute la journée. Très satisfaite.
+AV041,2026-03-27,Huile visage et corps,revendeur,3,J'attends les promotions pour en racheter. Avis mitigé.
+AV042,2026-03-30,Baume à lèvres,site web,2,Colis arrivé abîmé.
+AV043,2026-04-01,Eau micellaire,site web,2,"Aucun suivi, j'ai dû appeler trois fois. Je ne rachèterai pas en l'état."
+AV044,2026-04-03,Crème de jour Zeitoun,site web,2,Met trop de temps à pénétrer le matin. À améliorer.
+AV045,2026-04-03,Crème de jour Zeitoun,Instagram,5,"Ma mère et moi l'utilisons, nous avons la peau toute douce. Très satisfaite."
+AV046,2026-04-03,Crème de nuit Zeitoun,Instagram,5,"Le parfum est discret, j'adore. Je rachèterai."
+AV047,2026-04-03,Crème de jour Zeitoun,revendeur,1,Pompe cassée à la réception. Je ne rachèterai pas en l'état.
+AV048,2026-04-04,Crème de nuit Zeitoun,site web,2,Trop cher pour 50 ml. J'attendais mieux de cette marque.
+AV049,2026-04-04,Eau micellaire,revendeur,5,Le seul nettoyant qui ne me pique pas les yeux.
+AV050,2026-04-08,Crème de nuit Zeitoun,revendeur,4,"Texture légère, absorbée tout de suite. Merci !"
+AV051,2026-04-11,Crème de nuit Zeitoun,site web,1,"La texture a changé depuis ma dernière commande, elle est plus fluide. Déçue."
+AV052,2026-04-11,Masque à l'argile,site web,5,Colis très bien protégé. À conseiller.
+AV053,2026-04-14,Huile visage et corps,revendeur,4,"Je peux me maquiller juste après, ça ne peluche pas. Déjà mon troisième achat."
+AV054,2026-04-15,Crème de jour Zeitoun,site web,2,"Il reste un tiers du produit au fond, la pompe ne l'attrape pas. J'attendais mieux de cette marque."
+AV055,2026-04-16,Crème de jour Zeitoun,site web,5,Pénètre vite et ne laisse pas de film gras. Merci !
+AV056,2026-04-16,Baume à lèvres,Instagram,5,"Ingrédients naturels et fabrication locale, bravo. À conseiller."
+AV057,2026-04-17,Crème de nuit Zeitoun,revendeur,5,"J'avais peur que ce soit gras avec l'huile d'olive, pas du tout. Déjà mon troisième achat."
+AV058,2026-04-17,Huile visage et corps,Instagram,5,Je sens la différence depuis que je l'utilise tous les jours. Déjà mon troisième achat.
+AV059,2026-04-19,Crème de jour Zeitoun,Instagram,2,Il manquait un produit dans ma commande. À améliorer.
+AV060,2026-04-26,Savon à l'huile d'olive,site web,2,L'odeur d'olive est trop présente pour moi. Je ne rachèterai pas en l'état.
+AV061,2026-04-26,Eau micellaire,site web,5,Le seul nettoyant qui ne me pique pas les yeux. Déjà mon troisième achat.
+AV062,2026-04-27,Crème de nuit Zeitoun,site web,5,"Très nourrissant, parfait pour l'hiver. Merci !"
+AV063,2026-04-28,Crème de nuit Zeitoun,revendeur,5,Ma peau sèche a enfin trouvé son produit.
+AV064,2026-04-29,Crème de jour Zeitoun,site web,5,"Je peux me maquiller juste après, ça ne peluche pas. Très satisfaite."
+AV065,2026-05-01,Crème de jour Zeitoun,site web,5,Peau confortable toute la journée. Mes collègues l'ont adopté aussi.
+AV066,2026-05-04,Huile visage et corps,site web,2,"Ça colle, je ne peux pas me maquiller dessus. Déçue."
+AV067,2026-05-06,Crème de jour Zeitoun,revendeur,2,"Rougeurs après deux applications, j'ai arrêté. J'attendais mieux de cette marque."
+AV068,2026-05-08,Savon à l'huile d'olive,Instagram,3,"Livraison dans les délais, mais sans message de suivi. Avis mitigé."
+AV069,2026-05-09,Savon à l'huile d'olive,site web,5,"Reçu en deux jours à Sousse, merci. Très satisfaite."
+AV070,2026-05-09,Crème de jour Zeitoun,site web,2,Il manquait un produit dans ma commande. Je ne rachèterai pas en l'état.
+AV071,2026-05-12,Baume à lèvres,site web,5,Livraison rapide et colis soigné. Très satisfaite.
+AV072,2026-05-14,Huile visage et corps,Instagram,5,Enfin un soin qui ne sent pas trop fort. À conseiller.
+AV073,2026-05-14,Savon à l'huile d'olive,site web,5,Pas cher et ça dure longtemps. Déjà mon troisième achat.
+AV074,2026-05-18,Huile visage et corps,site web,4,"Hydrate bien, même quand il fait froid."
+AV075,2026-05-19,Crème de nuit Zeitoun,revendeur,1,Le prix a encore augmenté. J'attendais mieux de cette marque.
+AV076,2026-05-21,Crème de nuit Zeitoun,Instagram,4,"Barcha behi, la texture est top. Je rachèterai."
+AV077,2026-05-21,Eau micellaire,Instagram,3,"Le flacon est pratique, mais on ne voit pas ce qu'il reste. À voir sur la durée."
+AV078,2026-05-28,Crème de nuit Zeitoun,site web,3,"Emballage simple, sans plus. À voir sur la durée."
+AV079,2026-06-03,Huile visage et corps,site web,5,Ma peau sèche a enfin trouvé son produit. Déjà mon troisième achat.
+AV080,2026-06-04,Crème de nuit Zeitoun,site web,2,Trop cher pour 50 ml. Déçue.
+AV081,2026-06-05,Huile visage et corps,Instagram,3,"Hydrate correctement, sans plus. Avis mitigé."
+AV082,2026-06-05,Crème de jour Zeitoun,site web,2,"Il reste un tiers du produit au fond, la pompe ne l'attrape pas. Je ne rachèterai pas en l'état."
+AV083,2026-06-08,Crème de jour Zeitoun,revendeur,5,Ma peau est vraiment plus douce. Déjà mon troisième achat.
+AV084,2026-06-11,Huile visage et corps,revendeur,5,"Texture légère, absorbée tout de suite. Déjà mon troisième achat."
+AV085,2026-06-12,Crème de jour Zeitoun,site web,5,Peau confortable toute la journée. Je recommande.
+AV086,2026-06-13,Eau micellaire,site web,3,"Petite sensation de chaleur au début, puis plus rien. Avis mitigé."
+AV087,2026-06-14,Savon à l'huile d'olive,site web,5,Colis très bien protégé. Très satisfaite.
+AV088,2026-06-15,Crème de nuit Zeitoun,site web,4,Ma peau est vraiment plus douce. Merci !
+AV089,2026-06-16,Crème de jour Zeitoun,Instagram,5,Fière d'acheter un produit fabriqué à Sfax.
+AV090,2026-06-17,Savon à l'huile d'olive,Instagram,4,Une marque tunisienne dont on connaît l'origine des ingrédients. Je recommande.
+AV091,2026-06-20,Crème de jour Zeitoun,site web,1,Je trouve l'équivalent moins cher en pharmacie. J'attendais mieux de cette marque.
+AV092,2026-06-21,Huile visage et corps,site web,2,L'odeur tourne après quelques semaines d'utilisation. Déçue.
+AV093,2026-06-22,Crème de nuit Zeitoun,Instagram,5,Enfin un soin qui ne sent pas trop fort. Merci !
+AV094,2026-06-22,Crème de nuit Zeitoun,revendeur,3,"Parfum neutre, ni bien ni mal. Avis mitigé."
+AV095,2026-06-23,Huile visage et corps,site web,5,Peau confortable toute la journée.
+AV096,2026-06-26,Savon à l'huile d'olive,Instagram,2,"Aucun suivi, j'ai dû appeler trois fois. À améliorer."
+AV097,2026-06-27,Crème de nuit Zeitoun,site web,4,L'odeur me rappelle le jardin de ma grand-mère. Déjà mon troisième achat.
+AV098,2026-06-29,Crème de nuit Zeitoun,site web,5,Fini les tiraillements après la douche. À conseiller.
+AV099,2026-07-04,Savon à l'huile d'olive,site web,5,Une odeur de géranium très agréable. Mes collègues l'ont adopté aussi.
+AV100,2026-07-06,Savon à l'huile d'olive,site web,5,Très bon rapport qualité-prix. Déjà mon troisième achat.
+AV101,2026-07-08,Crème de nuit Zeitoun,Instagram,5,"Très nourrissant, parfait pour l'hiver. Déjà mon troisième achat."
+AV102,2026-07-09,Eau micellaire,site web,2,Obligée de dévisser le flacon pour récupérer le produit. À améliorer.
+AV103,2026-07-10,Crème de nuit Zeitoun,site web,2,"La pompe envoie trop de produit d'un coup, quel gâchis. J'attendais mieux de cette marque."
+AV104,2026-07-10,Savon à l'huile d'olive,revendeur,5,"Ce produit a guéri mon eczéma, je le recommande à tout le monde. Mes collègues l'ont adopté aussi."
+AV105,2026-07-11,Huile visage et corps,revendeur,1,Je n'aime pas du tout le parfum. J'attendais mieux de cette marque.
+AV106,2026-07-12,Huile visage et corps,revendeur,2,L'odeur tourne après quelques semaines d'utilisation.
+AV107,2026-07-15,Crème de jour Zeitoun,Instagram,1,Il manquait un produit dans ma commande. Déçue.
+AV108,2026-07-16,Crème de jour Zeitoun,Instagram,5,J'aime savoir d'où vient l'huile. Déjà mon troisième achat.
+AV109,2026-07-17,Crème de nuit Zeitoun,revendeur,5,Ma peau sèche a enfin trouvé son produit. Je rachèterai.
+AV110,2026-07-17,Eau micellaire,site web,2,Pompe cassée à la réception.
+AV111,2026-07-18,Crème de nuit Zeitoun,site web,4,Ma peau est vraiment plus douce. Je rachèterai.
+AV112,2026-07-21,Baume à lèvres,site web,2,"Le livreur n'est jamais passé, colis renvoyé. Dommage, le produit est bon."
+AV113,2026-07-21,Crème de jour Zeitoun,Instagram,2,Un format plus petit et moins cher serait bienvenu. À améliorer.
+AV114,2026-07-24,Huile visage et corps,site web,5,J'apprécie le flacon en verre que l'on peut recycler. Je rachèterai.
+AV115,2026-07-28,Crème de jour Zeitoun,site web,2,"Trop gras pour moi, mon visage brille à midi. Je ne rachèterai pas en l'état."
+AV116,2026-08-03,Huile visage et corps,revendeur,4,Je sens la différence depuis que je l'utilise tous les jours.
+AV117,2026-08-04,Huile visage et corps,site web,5,"Ingrédients naturels et fabrication locale, bravo."
+AV118,2026-08-06,Huile visage et corps,site web,3,"Bien en hiver, trop riche pour moi en été."
+AV119,2026-08-06,Huile visage et corps,site web,5,"Hydrate bien, même quand il fait froid. Déjà mon troisième achat."
+AV120,2026-08-07,Huile visage et corps,site web,5,J'aime savoir d'où vient l'huile. À conseiller.
+AV121,2026-08-10,Baume à lèvres,revendeur,5,"Composition courte et claire, ça change."
+AV122,2026-08-12,Crème de jour Zeitoun,site web,2,Changez cette pompe ! Impossible de finir le flacon.
+AV123,2026-08-14,Crème de jour Zeitoun,Instagram,5,Texture parfaite pour ma peau mixte. Déjà mon troisième achat.
+AV124,2026-08-14,Savon à l'huile d'olive,site web,3,"Colis reçu, carton un peu abîmé, produit intact. À voir sur la durée."
+AV125,2026-08-16,Crème de jour Zeitoun,Instagram,5,"Très bon produit, ma peau a bien meilleure mine."
+AV126,2026-08-19,Huile visage et corps,revendeur,5,"Parfum léger, parfait le soir. Merci !"
+AV127,2026-08-20,Savon à l'huile d'olive,site web,5,Une odeur de géranium très agréable. Merci !
+AV128,2026-08-23,Crème de jour Zeitoun,site web,4,"Ni collant ni lourd, même en été. Je rachèterai."
+AV129,2026-08-23,Crème de nuit Zeitoun,site web,2,"La texture a changé depuis ma dernière commande, elle est plus fluide. Je ne rachèterai pas en l'état."
+AV130,2026-08-24,Huile visage et corps,site web,5,"J'avais peur que ce soit gras avec l'huile d'olive, pas du tout. Je rachèterai."
+AV131,2026-08-26,Huile visage et corps,revendeur,5,"Fondant, agréable à étaler, une petite quantité suffit. Je rachèterai."
+AV132,2026-08-27,Savon à l'huile d'olive,Instagram,4,"Très bon produit, ma peau a bien meilleure mine. Déjà mon troisième achat."
+AV133,2026-08-27,Crème de jour Zeitoun,site web,3,"La pompe marche, mais il faut insister au début."
+AV134,2026-08-31,Huile visage et corps,site web,1,"Ça colle, je ne peux pas me maquiller dessus. J'attendais mieux de cette marque."
+AV135,2026-09-01,Masque à l'argile,site web,1,"Le livreur n'est jamais passé, colis renvoyé. J'attendais mieux de cette marque."
+AV136,2026-09-02,Crème de nuit Zeitoun,Instagram,1,Un format plus petit et moins cher serait bienvenu.
+AV137,2026-09-05,Baume à lèvres,revendeur,5,"Reçu en deux jours à Sousse, merci. Mes collègues l'ont adopté aussi."
+AV138,2026-09-07,Huile visage et corps,site web,5,"Texture légère, absorbée tout de suite. Je rachèterai."
+AV139,2026-09-07,Eau micellaire,site web,1,"Pompe cassée à la réception. Dommage, le produit est bon."
+AV140,2026-09-08,Crème de jour Zeitoun,site web,5,Pénètre vite et ne laisse pas de film gras. Je rachèterai.
+AV141,2026-09-08,Crème de jour Zeitoun,Instagram,1,"Colis arrivé abîmé. Dommage, le produit est bon."
+AV142,2026-09-11,Crème de jour Zeitoun,site web,1,Obligée de dévisser le flacon pour récupérer le produit. Déçue.
+AV143,2026-09-12,Crème de nuit Zeitoun,site web,2,L'odeur d'olive est trop présente pour moi. J'attendais mieux de cette marque.
+AV144,2026-09-12,Huile visage et corps,Instagram,5,"Joli emballage, parfait pour offrir. Je recommande."
+AV145,2026-09-15,Crème de jour Zeitoun,Instagram,1,"Changez cette pompe ! Impossible de finir le flacon. Dommage, le produit est bon."
+AV146,2026-09-16,Baume à lèvres,Instagram,5,Prix honnête pour cette qualité.
+AV147,2026-09-23,Crème de nuit Zeitoun,revendeur,5,Pénètre vite et ne laisse pas de film gras. Je recommande.
+AV148,2026-09-25,Huile visage et corps,Instagram,5,"Très beau flacon en verre, il reste dans ma salle de bain. Merci !"
+AV149,2026-09-26,Huile visage et corps,Instagram,5,J'aime savoir d'où vient l'huile. Mes collègues l'ont adopté aussi.
+AV150,2026-09-28,Crème de nuit Zeitoun,Instagram,2,"Il reste un tiers du produit au fond, la pompe ne l'attrape pas."
+AV151,2026-09-29,Huile visage et corps,site web,5,"Barcha behi, la texture est top."
+AV152,2026-09-30,Crème de nuit Zeitoun,revendeur,5,Texture parfaite pour ma peau mixte. Mes collègues l'ont adopté aussi.
+AV153,2026-10-01,Eau micellaire,revendeur,5,Peau très sensible et aucune réaction. À conseiller.
+AV154,2026-10-03,Crème de jour Zeitoun,site web,1,"Trop gras pour moi, mon visage brille à midi. J'attendais mieux de cette marque."
+AV155,2026-10-03,Crème de jour Zeitoun,revendeur,4,Livraison rapide et colis soigné. À conseiller.
+AV156,2026-10-04,Crème de jour Zeitoun,site web,1,Pas assez hydratant pour ma peau très sèche. Je ne rachèterai pas en l'état.
+AV157,2026-10-06,Crème de nuit Zeitoun,revendeur,2,Pompe cassée à la réception. À améliorer.
+AV158,2026-10-06,Savon à l'huile d'olive,revendeur,1,"Aucun suivi, j'ai dû appeler trois fois. Déçue."
+AV159,2026-10-06,Crème de nuit Zeitoun,site web,2,Le prix a encore augmenté. Déçue.
+AV160,2026-10-07,Crème de nuit Zeitoun,site web,3,"Je ne sens presque rien, c'est un peu dommage. À voir sur la durée."
+AV161,2026-10-09,Savon à l'huile d'olive,revendeur,5,"Ma mère et moi l'utilisons, nous avons la peau toute douce. Je rachèterai."
+AV162,2026-10-11,Crème de nuit Zeitoun,revendeur,5,"Ni collant ni lourd, même en été. Je recommande."
+AV163,2026-10-11,Crème de jour Zeitoun,revendeur,3,"Texture correcte, un peu longue à pénétrer. À voir sur la durée."
+AV164,2026-10-11,Huile visage et corps,site web,5,Ma peau sèche a enfin trouvé son produit. À conseiller.
+AV165,2026-10-11,Eau micellaire,site web,2,La pompe se bloque au bout de deux semaines.
+AV166,2026-10-11,Crème de nuit Zeitoun,site web,2,Dix jours pour recevoir ma commande.
+AV167,2026-10-13,Eau micellaire,site web,2,Dix jours pour recevoir ma commande. À améliorer.
+AV168,2026-10-13,Crème de nuit Zeitoun,revendeur,2,Un format plus petit et moins cher serait bienvenu. Je ne rachèterai pas en l'état.
+AV169,2026-10-15,Crème de jour Zeitoun,Instagram,5,Fini les tiraillements après la douche.
+AV170,2026-10-18,Crème de jour Zeitoun,Instagram,2,La pompe se bloque au bout de deux semaines. Je ne rachèterai pas en l'état.
+AV171,2026-10-18,Crème de nuit Zeitoun,Instagram,2,Changez cette pompe ! Impossible de finir le flacon. Déçue.
+AV172,2026-10-19,Huile visage et corps,Instagram,5,Fini les tiraillements après la douche. Merci !
+AV173,2026-10-26,Eau micellaire,revendeur,5,Enfin un soin qui ne sent pas trop fort.
+AV174,2026-10-30,Huile visage et corps,site web,5,Je sens la différence depuis que je l'utilise tous les jours. Très satisfaite.
+AV175,2026-11-03,Huile visage et corps,site web,2,"Trop gras pour moi, mon visage brille à midi. Déçue."
+AV176,2026-11-03,Eau micellaire,site web,4,"Le parfum est discret, j'adore."
+AV177,2026-11-03,Crème de jour Zeitoun,site web,3,Prix dans la moyenne des marques naturelles. Avis mitigé.
+AV178,2026-11-03,Savon à l'huile d'olive,site web,5,"Composition courte et claire, ça change. Déjà mon troisième achat."
+AV179,2026-11-06,Crème de nuit Zeitoun,revendeur,5,"Barcha behi, la texture est top. Déjà mon troisième achat."
+AV180,2026-11-07,Huile visage et corps,Instagram,3,"Il faut vraiment en mettre très peu, sinon ça brille."
+AV181,2026-11-08,Eau micellaire,site web,5,Peau très sensible et aucune réaction. Je recommande.
+AV182,2026-11-10,Baume à lèvres,site web,5,"Composition courte et claire, ça change. Je rachèterai."
+AV183,2026-11-11,Crème de jour Zeitoun,revendeur,5,"Très nourrissant, parfait pour l'hiver."
+AV184,2026-11-11,Huile visage et corps,revendeur,3,"C'est bien, mais il m'en faut deux fois par jour."
+AV185,2026-11-11,Savon à l'huile d'olive,site web,3,"Odeur particulière, on s'habitue. Avis mitigé."
+AV186,2026-11-11,Huile visage et corps,Instagram,2,Je n'aime pas du tout le parfum. À améliorer.
+AV187,2026-11-11,Crème de nuit Zeitoun,site web,1,Le flacon a fui dans mon sac.
+AV188,2026-11-12,Crème de nuit Zeitoun,revendeur,5,"Ma mère et moi l'utilisons, nous avons la peau toute douce. À conseiller."
+AV189,2026-11-13,Huile visage et corps,revendeur,5,Fière d'acheter un produit fabriqué à Sfax. Je rachèterai.
+AV190,2026-11-14,Eau micellaire,revendeur,5,"Parfum léger, parfait le soir. Déjà mon troisième achat."
+AV191,2026-11-16,Crème de nuit Zeitoun,Instagram,2,L'odeur tourne après quelques semaines d'utilisation. J'attendais mieux de cette marque.
+AV192,2026-11-19,Crème de nuit Zeitoun,revendeur,4,"J'avais peur que ce soit gras avec l'huile d'olive, pas du tout. Mes collègues l'ont adopté aussi."
+AV193,2026-11-19,Eau micellaire,site web,1,La pompe se bloque au bout de deux semaines. Déçue.
+AV194,2026-11-19,Crème de nuit Zeitoun,site web,1,"Dix jours pour recevoir ma commande. Dommage, le produit est bon."
+AV195,2026-11-19,Crème de jour Zeitoun,Instagram,1,Je trouve l'équivalent moins cher en pharmacie. Je ne rachèterai pas en l'état.
+AV196,2026-11-20,Crème de nuit Zeitoun,revendeur,2,Met trop de temps à pénétrer le matin. J'attendais mieux de cette marque.
+AV197,2026-11-21,Savon à l'huile d'olive,site web,5,L'odeur me rappelle le jardin de ma grand-mère. Merci !
+AV198,2026-11-23,Eau micellaire,revendeur,2,"La pompe envoie trop de produit d'un coup, quel gâchis."
+AV199,2026-11-25,Huile visage et corps,site web,5,Mes joues ne pèlent plus. Je rachèterai.
+AV200,2026-11-25,Crème de nuit Zeitoun,Instagram,2,Le flacon a fui dans mon sac. Déçue.

@@ -1,0 +1,61 @@
+id_compte,compte,type,ville,pays,points_de_vente,statut,etape_pipeline,ca_2026_tnd,derniere_commande,marques_concurrentes,contact_fonction,commentaire
+C001,Hôtel Dar Zitoun – Spa,hôtel-spa,Nabeul,Tunisie,1,prospect,à contacter,0,,Argavie,direction de l'hôtel,Aucun contact à ce jour
+C002,Para Corniche,parapharmacie,Bizerte,Tunisie,3,prospect,à contacter,0,,Sebkha Cosmétique,gérant,Aucun contact à ce jour
+C003,Para Lumière,parapharmacie,Djerba,Tunisie,2,client inactif,à réactiver,0,2025-08-27,Argavie ; Florétal,responsable des achats,Changement de gérance
+C004,Pharmacie des Orangers,pharmacie,La Marsa,Tunisie,1,prospect,devis envoyé,0,,Argavie,responsable parapharmacie,Rappeler après les soldes
+C005,Para Natura,parapharmacie,Sfax,Tunisie,3,client inactif,à réactiver,0,2025-04-05,Argavie,gérant,Mécontent d'un retard de livraison
+C006,Bains du Vieux-Port,hôtel-spa,Gabès,Tunisie,1,client inactif,à réactiver,0,2025-05-31,Sebkha Cosmétique,direction de l'hôtel,Mécontent d'un retard de livraison
+C007,Spa Fleur de Sel,hôtel-spa,Djerba,Tunisie,1,client actif,client – réassort à relancer,11200,2026-12-07,Sebkha Cosmétique,direction de l'hôtel,Bon emplacement en caisse
+C008,Parapharmacie du Stade,parapharmacie,Paris,France,3,prospect,négociation,0,,aucune,gérant,Rappeler après les soldes
+C009,Parapharmacie La Rose,parapharmacie,Paris,France,1,prospect,premier contact,0,,Argavie,responsable des achats,Demande des preuves d'efficacité
+C010,Hôtel La Kasbah – Spa,hôtel-spa,Djerba,Tunisie,1,client inactif,à réactiver,0,2025-09-28,aucune,responsable du spa,Mécontent d'un retard de livraison
+C011,Villa Azur – Spa,hôtel-spa,Marseille,France,1,prospect,à contacter,0,,Argavie,direction de l'hôtel,Aucun contact à ce jour
+C012,Hôtel Le Patio – Spa,hôtel-spa,Marseille,France,1,client actif,client – suivi,7100,2026-11-01,Argavie ; Florétal,responsable du spa,Demande une formation de l'équipe
+C013,Pharmacie Bab Bhar,pharmacie,Hammamet,Tunisie,1,client actif,client – suivi,10750,2026-08-26,Sebkha Cosmétique,responsable parapharmacie,Réassort régulier
+C014,Parapharmacie des Thermes,parapharmacie,Gabès,Tunisie,2,client inactif,à réactiver,0,2025-10-01,aucune,gérante,A réduit son rayon naturel
+C015,Parapharmacie du Golfe,parapharmacie,Nabeul,Tunisie,3,client actif,client – suivi,12800,2026-10-11,Argavie ; Florétal,gérante,Paiements toujours à l'heure
+C016,Pharmacie du Marché,pharmacie,Hammamet,Tunisie,1,prospect,à contacter,0,,Argavie ; Florétal,titulaire,Aucun contact à ce jour
+C017,Pharmacie du Théâtre,pharmacie,Hammamet,Tunisie,1,prospect,devis envoyé,0,,Florétal,titulaire,Trouve les prix élevés
+C018,Para Bien-Être,parapharmacie,Marseille,France,1,prospect,premier contact,0,,Florétal,responsable des achats,Intéressé par une marque locale
+C019,Hôtel Bleu Marine – Spa,hôtel-spa,Monastir,Tunisie,1,client actif,client – suivi,3350,2026-11-07,aucune,responsable du spa,Commande surtout les crèmes
+C020,Para Horizon,parapharmacie,Nice,France,3,client actif,client – réassort à relancer,8700,2026-10-02,Argavie ; Florétal,gérant,Souhaite des testeurs
+C021,Parapharmacie du Centre,parapharmacie,Sfax,Tunisie,4,client actif,client – réassort à relancer,25900,2026-09-07,Florétal,gérant,Réassort régulier
+C022,Pharmacie de la Gare,pharmacie,Nabeul,Tunisie,1,client actif,client – réassort à relancer,12550,2026-09-15,aucune,responsable parapharmacie,Paiements toujours à l'heure
+C023,Pharmacie des Jasmins,pharmacie,Marseille,France,4,prospect,à contacter,0,,Sebkha Cosmétique,titulaire,Aucun contact à ce jour
+C024,Pharmacie de la Médina,pharmacie,Sfax,Tunisie,1,prospect,rendez-vous pris,0,,Argavie ; Florétal,titulaire,Trouve les prix élevés
+C025,Parapharmacie Les Amandiers,parapharmacie,Gabès,Tunisie,2,client actif,client – suivi,7300,2026-09-01,Argavie,gérante,Demande une formation de l'équipe
+C026,Para Olympe,parapharmacie,Sfax,Tunisie,3,client inactif,à réactiver,0,2025-09-12,aucune,gérante,Mécontent d'un retard de livraison
+C027,Parapharmacie des Remparts,parapharmacie,Tunis,Tunisie,1,prospect,à contacter,0,,Florétal,gérante,Aucun contact à ce jour
+C028,Pharmacie de la Plage,pharmacie,Gabès,Tunisie,2,client actif,client – suivi,4400,2026-11-01,aucune,responsable parapharmacie,Demande une formation de l'équipe
+C029,Pharmacie Ennour,pharmacie,La Marsa,Tunisie,1,client actif,client – suivi,4500,2026-10-13,Argavie,responsable parapharmacie,Réassort régulier
+C030,Hôtel des Salines – Spa,hôtel-spa,Marseille,France,1,prospect,devis envoyé,0,,aucune,direction de l'hôtel,Intéressé par une marque locale
+C031,Parapharmacie de l'Étoile,parapharmacie,Nice,France,1,prospect,à contacter,0,,Argavie ; Florétal,gérante,Aucun contact à ce jour
+C032,Para Avenue,parapharmacie,Tunis,Tunisie,1,prospect,négociation,0,,aucune,gérante,Trouve les prix élevés
+C033,Domaine des Oliveraies – Spa,hôtel-spa,Bizerte,Tunisie,1,client actif,client – suivi,12050,2026-09-19,Argavie ; Florétal,direction de l'hôtel,Commande surtout les crèmes
+C034,Thalasso du Cap,hôtel-spa,Marseille,France,1,client actif,client – suivi,8850,2026-11-08,Sebkha Cosmétique,direction de l'hôtel,Bon emplacement en caisse
+C035,Spa du Parc,hôtel-spa,Montpellier,France,1,prospect,devis envoyé,0,,Argavie ; Florétal,responsable du spa,Demande des preuves d'efficacité
+C036,Pharmacie Ibn Sina,pharmacie,Bizerte,Tunisie,4,client actif,client – réassort à relancer,25500,2026-12-09,Argavie,responsable parapharmacie,Souhaite des testeurs
+C037,Parapharmacie du Phare,parapharmacie,Nice,France,1,client actif,client – réassort à relancer,8150,2026-10-05,Sebkha Cosmétique,responsable des achats,Paiements toujours à l'heure
+C038,Spa des Sources,hôtel-spa,Nabeul,Tunisie,1,client actif,client – suivi,6150,2026-11-08,Argavie ; Florétal,responsable du spa,Demande une formation de l'équipe
+C039,Hôtel Les Tamaris – Spa,hôtel-spa,Hammamet,Tunisie,1,client actif,client – suivi,11250,2026-10-12,Sebkha Cosmétique,responsable du spa,Commande surtout les crèmes
+C040,Para Médina,parapharmacie,Gabès,Tunisie,4,prospect,à contacter,0,,Argavie ; Florétal,gérante,Aucun contact à ce jour
+C041,Pharmacie Essalem,pharmacie,Sfax,Tunisie,3,client actif,client – suivi,20300,2026-11-15,Sebkha Cosmétique,titulaire,Réassort régulier
+C042,Parapharmacie Les Palmiers,parapharmacie,Hammamet,Tunisie,3,client actif,client – suivi,24000,2026-10-03,Sebkha Cosmétique,gérante,Souhaite des testeurs
+C043,Pharmacie des Arcades,pharmacie,Djerba,Tunisie,1,prospect,devis envoyé,0,,Sebkha Cosmétique,responsable parapharmacie,Intéressé par une marque locale
+C044,Hôtel Les Dunes – Spa,hôtel-spa,Djerba,Tunisie,1,prospect,premier contact,0,,aucune,responsable du spa,Rencontré sur un salon en novembre 2026 ; cherche une marque locale
+C045,Pharmacie El Amal,pharmacie,Monastir,Tunisie,1,prospect,négociation,0,,Argavie ; Florétal,titulaire,Intéressé par une marque locale
+C046,Hôtel El Mansour – Spa,hôtel-spa,Bizerte,Tunisie,1,client actif,client – suivi,8650,2026-08-22,Argavie,direction de l'hôtel,Paiements toujours à l'heure
+C047,Maison des Thermes,hôtel-spa,Sfax,Tunisie,1,client actif,client – réassort à relancer,10600,2026-11-12,Sebkha Cosmétique,responsable du spa,Souhaite des testeurs
+C048,Pharmacie du Lac,pharmacie,Paris,France,3,prospect,rendez-vous pris,0,,Sebkha Cosmétique,responsable parapharmacie,Trouve les prix élevés
+C049,Hôtel Les Mimosas – Spa,hôtel-spa,Nice,France,1,prospect,rendez-vous pris,0,,Argavie ; Florétal,direction de l'hôtel,Trouve les prix élevés
+C050,Parapharmacie Yasmine,parapharmacie,Kairouan,Tunisie,2,prospect,rendez-vous pris,0,,Argavie,gérante,Demande des preuves d'efficacité
+C051,Para Menzah,parapharmacie,Monastir,Tunisie,2,client inactif,à réactiver,0,2025-09-21,Argavie ; Florétal,responsable des achats,Changement de gérance
+C052,Parapharmacie Les Oliviers,parapharmacie,Sfax,Tunisie,3,prospect,à contacter,0,,Argavie,responsable des achats,Rayon soin visage important ; aucun contact à ce jour
+C053,Pharmacie du Belvédère,pharmacie,Hammamet,Tunisie,1,client actif,client – réassort à relancer,3100,2026-11-16,Argavie,responsable parapharmacie,Bon emplacement en caisse
+C054,Hôtel du Golfe – Spa,hôtel-spa,Tunis,Tunisie,1,client actif,client – suivi,10000,2026-09-25,Florétal,direction de l'hôtel,Bon emplacement en caisse
+C055,Para Carthage,parapharmacie,Sfax,Tunisie,2,client inactif,à réactiver,0,2025-08-16,aucune,gérante,Changement de gérance
+C056,Para Santé Plus,parapharmacie,Sfax,Tunisie,1,client actif,client – réassort à relancer,3350,2026-11-07,aucune,gérant,Réassort régulier
+C057,Résidence Les Lauriers – Spa,hôtel-spa,Nice,France,1,client actif,client – réassort à relancer,5450,2026-10-17,aucune,responsable du spa,Souhaite des testeurs
+C058,Parapharmacie du Port,parapharmacie,Bizerte,Tunisie,1,prospect,devis envoyé,0,,Florétal,gérant,Devis envoyé le 02/12/2026 ; sans réponse depuis
+C059,Pharmacie Hannibal,pharmacie,Hammamet,Tunisie,3,prospect,premier contact,0,,Argavie ; Florétal,titulaire,Rappeler après les soldes
+C060,Hôtel Sidi Salem – Spa,hôtel-spa,Djerba,Tunisie,1,client actif,client – suivi,6850,2026-09-10,aucune,direction de l'hôtel,Réassort régulier
