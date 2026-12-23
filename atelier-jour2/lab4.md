@@ -1,7 +1,7 @@
 # Lab 4 — Un tableau de bord fiable en 45 minutes
 
 **Durée :** 45 min, en binôme. **Outil :** Antigravity. **Aucun code :** vous décrivez, l'agent réalise, vous vérifiez.
-**Prérequis :** les quatre skills du jour 2 installés (Lab 3, étape 6). `fiche-autorisations.md` à portée de main.
+**Prérequis :** les quatre skills du jour 2 installés (Lab 3, étape 7). `fiche-autorisations.md` à portée de main.
 
 ## Choisissez votre parcours
 

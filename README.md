@@ -43,9 +43,9 @@ Un seul cas relie les deux jours : **Jnina Naturals**, une marque fictive de cos
 | M1 — Comprendre l'IA générative | 60 min | [Slides](slides/jour1.pdf) |
 | M2 — Prise en main d'Antigravity | 30 min | [Exercices](atelier-jour1/exercices.md) |
 | M3 — Prompting : le cadre et les techniques avancées | 85 min | [Exercices](atelier-jour1/exercices.md) |
-| **Lab 1** — Du prompt naïf au prompt de production | 75 min | [Énoncé](atelier-jour1/lab1.md) |
+| **Lab 1** — Du prompt naïf au prompt de production | 75 min | [Énoncé](atelier-jour1/lab1.md) · [Pas à pas](atelier-jour1/guide-labs-1-2.md) |
 | M4 — Concevoir des skills | 30 min | [Slides](slides/jour1.pdf) |
-| **Lab 2** — Votre savoir-faire en skills | 75 min | [Énoncé](atelier-jour1/lab2.md) |
+| **Lab 2** — Votre savoir-faire en skills | 75 min | [Énoncé](atelier-jour1/lab2.md) · [Pas à pas](atelier-jour1/guide-labs-1-2.md) |
 
 ### Jour 2 — Connecter l'IA à vos documents et la faire agir
 
@@ -77,6 +77,7 @@ Les Labs 1, 2, 4 et 5 proposent un **parcours M (marketing)** et un **parcours V
 ├── atelier-jour1/
 │   ├── exercices.md               modules 2 et 3
 │   ├── lab1.md, lab2.md
+│   ├── guide-labs-1-2.html        les Labs 1 et 2 pas à pas, à ouvrir d'un double-clic (.md : le même texte)
 │   ├── fiche-autorisations.md     que répondre quand l'agent demande une autorisation
 │   ├── bilan.md
 │   ├── livret-jour1.pdf           les énoncés du jour, à imprimer
@@ -110,7 +111,7 @@ Les offres et les quotas changent souvent : vérifiez-les dans la [documentation
 1. Copiez tout ce dossier sur votre ordinateur.
 2. Dans Antigravity, ouvrez `atelier-jour1/atelier-ia-marketing/` : ce dossier précisément, pas celui qui le contient.
 3. Choisissez les permissions **Request Review** : *Settings › General › Global Permissions › Permission Preset*.
-4. Suivez [`exercices.md`](atelier-jour1/exercices.md), puis les labs.
+4. Suivez [`exercices.md`](atelier-jour1/exercices.md), puis les labs. Pour les Labs 1 et 2, ouvrez `guide-labs-1-2.html` d'un double-clic : chaque étape y est détaillée.
 
 **Jour 2**
 
