@@ -1,0 +1,21 @@
+﻿id;entreprise;secteur;ville;offre;sites;mensualite_ht;jours_avant_fin_engagement;tickets_12_mois;incidents_majeurs_12_mois;satisfaction_sur_10;jours_retard_paiement;jours_depuis_dernier_contact
+C01;Cabinet Althéa Conseil;Conseil;Tunis;Fibre Pro 300;1;145;210;2;0;8;0;35
+C02;Clinique Les Mimosas;Santé;Sfax;Fibre Business 1000;1;420;75;6;3;4;0;120
+C03;Imprimerie Calame;Industrie;Sousse;Fibre Business 500;1;260;40;1;0;7;0;60
+C04;Hôtel Rive d'Azur;Tourisme;Monastir;Fibre Business 500;2;520;300;7;2;5;0;20
+C05;Transports Méridia;Logistique;Bizerte;Fibre Pro 300;4;551;55;5;1;5;45;150
+C06;École Horizon Plus;Éducation;Ariana;Fibre Business 500;1;260;180;0;0;9;0;95
+C07;Pharmacie du Palmier;Commerce;Gabès;Fibre Pro 100;1;95;25;0;0;8;0;30
+C08;Meubles Tamaris;Commerce;Sfax;Fibre Pro 300;3;413;88;3;0;6;0;200
+C09;Studio Kairos;Médias;Tunis;Fibre Business 1000;1;420;400;1;0;9;0;15
+C10;Agro Vallée Verte;Agroalimentaire;Siliana;5G Fixe Pro;2;220;65;8;2;3;0;110
+C11;Laboratoire Prisma;Santé;Ariana;Fibre Business 500;1;260;130;2;1;7;0;70
+C12;Assurances Le Phare;Assurance;Tunis;Fibre Business 500;7;1674;85;5;2;5;0;40
+C13;Garage Autovia;Automobile;Nabeul;Fibre Pro 100;1;95;500;1;0;6;12;180
+C14;Textile Fil d'Or;Industrie;Monastir;Fibre Pro 300;2;290;150;6;0;4;0;45
+C15;Centre d'appels Écho;Services;Sousse;Fibre Business 1000;2;840;30;4;1;6;0;25
+C16;Librairie Papyrus;Commerce;Tunis;Fibre Pro 100;2;190;20;2;0;7;60;75
+C17;Résidence Jasmin Blanc;Tourisme;Nabeul;Fibre Pro 300;1;145;95;1;0;8;0;50
+C18;Menuiserie Copeaux;Artisanat;Bizerte;Fibre Pro 100;1;95;240;0;0;9;0;130
+C19;Froid Industriel Nordis;Industrie;Gabès;Fibre Business 500;1;260;10;2;2;6;0;95
+C20;Agence Voyages Zénith;Tourisme;Tunis;Fibre Pro 300;1;145;350;3;0;5;0;65
